@@ -1,0 +1,45 @@
+# 药房寻药启事生成器配置文件
+# 复制此文件为 config.yaml 并填入实际值
+
+# API 配置
+api:
+  # Anthropic API 密钥（也可以通过环境变量 ANTHROPIC_API_KEY 设置）
+  key: your-api-key-here
+  # 使用的模型（默认）
+  model: claude-sonnet-4-20250514
+
+# 寻药启事默认配置
+notice:
+  # 默认风格：news（新闻体）、social（朋友圈体）、classic（传统启事体）
+  default_style: news
+  # 默认生成启事的 Top N 药品数量
+  default_top_n: 10
+
+# 输出配置
+output:
+  # 默认输出目录
+  default_dir: output
+  # 默认输出格式：markdown、html、both
+  default_format: both
+
+# 并发配置（LLM 调用并发数）
+concurrency: 5
+
+# 缓存配置
+cache:
+  # 是否启用缓存（避免重复调用 LLM）
+  enabled: true
+  # 缓存目录
+  dir: .cache
+
+# 日志配置
+logging:
+  # 是否显示详细日志
+  verbose: false
+  # 日志目录
+  dir: logs
+
+# 数据配置
+data:
+  # 默认数据目录
+  default_dir: data
